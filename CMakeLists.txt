@@ -4,6 +4,7 @@ project(RetroEngine)
 
 set(DECOMP_VERSION 1.3.3)
 
+
 option(RETRO_FORCE_CASE_INSENSITIVE "Forces case insensivity." OFF)
 option(RETRO_MOD_LOADER "Enables or disables the mod loader." ON)
 option(RETRO_USE_HW_RENDER "Enables usage of Hardware Render as an option." ON)
